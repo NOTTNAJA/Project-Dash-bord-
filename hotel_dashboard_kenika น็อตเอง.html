@@ -1,0 +1,309 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.db{padding:1rem 0;font-family:var(--font-sans)}
+.hdr-box.hdr-box{
+  background: linear-gradient(135deg, #1F3D2B, #2c5a40);
+  border-radius:16px;
+  padding:24px 28px;
+  margin-bottom:20px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+
+  box-shadow:0 8px 24px rgba(0,0,0,0.15);
+  border-top:3px solid #D4AF37;
+}
+.hdr-left{display:flex;flex-direction:column;gap:4px}
+.hdr-name{
+  font-size:26px;
+  font-weight:700;
+  color:#ffffff;
+  letter-spacing:1px;
+}
+.hdr-sub{font-size:13px;color:#cfded6(--color-text-secondary)}
+.hdr-right{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.hdr-badge.hdr-badge{
+  font-size:12px;
+  color:#1F3D2B;
+  background:#ffffff;
+  padding:6px 14px;
+  border-radius:20px;
+  font-weight:500;
+}
+.hdr-badge b{color:var(--color-text-primary);font-weight:500}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.kpi{
+  background: #ffffff;
+  border-radius:12px;
+  padding:18px;
+  border:1px solid #e5e5e5;
+
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  transition:0.2s;
+}
+.hdr-box:hover{
+  transform:translateY(-2px);
+  transition:0.2s;
+}
+
+.kpi:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 18px rgba(0,0,0,0.1);
+}
+
+.kpi:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 14px rgba(0,0,0,0.1);
+}
+.kpi-val{
+  font-size:34px;
+  font-weight:600;
+}
+
+.pill{display:inline-block;font-size:10px;padding:2px 8px;border-radius:20px;margin-top:5px;font-weight:500}
+.p-blue{background:#E6F1FB;color:#185FA5}
+.p-green{background:#EAF3DE;color:#3B6D11}
+.p-red{background:#FCEBEB;color:#A32D2D}
+.p-amber{background:#FAEEDA;color:#854F0B}
+.card{background:var(--color-background-primary);border:1.5px solid #b4b2a9;border-radius:var(--border-radius-lg);padding:14px 16px}
+.card-ttl{font-size:11px;font-weight:500;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.05em;margin-bottom:11px}
+.row2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px;margin-bottom:12px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.row4b{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px;margin-bottom:12px}
+.leg{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:9px}
+.leg-i{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--color-text-secondary)}
+.ld{width:9px;height:9px;border-radius:2px;flex-shrink:0}
+.tbl{width:100%;border-collapse:collapse;font-size:12px}
+.tbl th{color:var(--color-text-secondary);font-weight:500;padding:4px 6px;border-bottom:0.5px solid var(--color-border-tertiary);text-align:left;white-space:nowrap}
+.tbl td{padding:5px 6px;color:var(--color-text-primary);border-bottom:0.5px solid var(--color-border-tertiary)}
+.tbl tr:last-child td{border-bottom:none}
+.rt-badge{display:inline-block;font-size:10px;padding:1px 7px;border-radius:20px;white-space:nowrap}
+.wd-wrap{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-top:4px}
+.wd-col{text-align:center}
+.wd-lbl{font-size:10px;color:var(--color-text-secondary);margin-bottom:3px}
+.wd-bw{height:55px;display:flex;align-items:flex-end;justify-content:center}
+.wd-b{width:18px;border-radius:3px 3px 0 0;background:#7F77DD}
+.wd-v{font-size:10px;color:var(--color-text-primary);margin-top:3px}
+.hm-wrap{display:grid;grid-template-columns:repeat(51,1fr);gap:2px}
+.hm-cell{height:26px;border-radius:3px;cursor:default}
+</style>
+
+<div class="db">
+
+<!-- HEADER BOX -->
+<div class="hdr-box">
+  
+  <div class="hdr-left">
+    <div class="hdr-name">KENIKAR RAINTREE RESORT CHUMPHON</div>
+    <div class="hdr-sub">
+      Hotel Performance Dashboard · Executive Summary
+    </div>
+  </div>
+
+  <div class="hdr-right">
+    <div class="hdr-badge">📅 1 Feb – 23 Mar 2026</div>
+    <div class="hdr-badge">
+      <b>23</b> Rooms &nbsp;|&nbsp; <b>5</b> Types &nbsp;|&nbsp; <b>51</b> Days
+    </div>
+  </div>
+
+</div>
+
+<!-- KPI Row 1 -->
+<div class="g4">
+  <div class="kpi">
+    <div class="kpi-lbl">Total Revenue</div>
+    <div class="kpi-val">฿202,512</div>
+    <div class="kpi-sub">216 bookings active</div>
+    <div class="pill p-blue">125 unique guests</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-lbl">ADR</div>
+    <div class="kpi-val">฿938</div>
+    <div class="kpi-sub">Average Daily Rate</div>
+    <div class="pill p-green">per room night</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-lbl">RevPAR</div>
+    <div class="kpi-val">฿173</div>
+    <div class="kpi-sub">Revenue per Avail. Room</div>
+    <div class="pill p-blue">1,173 avail. room-nights</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-lbl">Occupancy Rate</div>
+    <div class="kpi-val" style="color:#1D9E75">18.4%</div>
+    <div class="kpi-sub">216 RN sold / 1,173 avail.</div>
+    <div class="pill p-green">เฉลี่ย 4.2 ห้อง/วัน</div>
+  </div>
+</div>
+
+<!-- KPI Row 2 -->
+<div class="g4" style="margin-bottom:14px">
+  <div class="kpi">
+    <div class="kpi-lbl">Room Nights Sold</div>
+    <div class="kpi-val">216 RN</div>
+    <div class="kpi-sub">Total room nights</div>
+    <div class="pill p-blue">ALOS 1.0 คืน</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-lbl">Best Room Type ADR</div>
+    <div class="kpi-val">฿1,594</div>
+    <div class="kpi-sub">Water Front with Balcony</div>
+    <div class="pill p-amber">14 room nights</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-lbl">Peak Day</div>
+    <div class="kpi-val">17 มี.ค.</div>
+    <div class="kpi-sub">฿13,570 — 14 ห้อง</div>
+    <div class="pill p-green">60.9% occupancy</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-lbl">Cancellation</div>
+    <div class="kpi-val" style="color:#E24B4A">3 รายการ</div>
+    <div class="kpi-sub">฿1,481 สูญเสีย</div>
+    <div class="pill p-red">1.4% cancel rate</div>
+  </div>
+</div>
+
+<!-- Dual chart -->
+<div class="card" style="margin-bottom:12px">
+  <div class="card-ttl">Daily Revenue (฿) &amp; Occupancy Rate (%) — รายวัน</div>
+  <div class="leg">
+    <div class="leg-i"><span class="ld" style="background:#378ADD"></span>Revenue (฿) แกนซ้าย</div>
+    <div class="leg-i"><span class="ld" style="background:#1D9E75;border-radius:50%"></span>Occupancy % แกนขวา</div>
+    <div class="leg-i"><span class="ld" style="background:#EF9F27;border-radius:50%"></span>ADR (฿) แกนซ้าย</div>
+  </div>
+  <div style="position:relative;height:200px"><canvas id="dualChart"></canvas></div>
+</div>
+
+<!-- Room Type + Channel + Weekday -->
+<div class="row3">
+  <div class="card">
+    <div class="card-ttl">Revenue by Room Type</div>
+    <div class="leg">
+      <div class="leg-i"><span class="ld" style="background:#888780"></span>Superior</div>
+      <div class="leg-i"><span class="ld" style="background:#7F77DD"></span>Deluxe Cottage</div>
+      <div class="leg-i"><span class="ld" style="background:#1D9E75"></span>Pet Friendly</div>
+      <div class="leg-i"><span class="ld" style="background:#378ADD"></span>Pool Access</div>
+      <div class="leg-i"><span class="ld" style="background:#EF9F27"></span>Water Front</div>
+    </div>
+    <div style="position:relative;height:155px"><canvas id="rtChart"></canvas></div>
+  </div>
+  <div class="card">
+    <div class="card-ttl">Channel Mix</div>
+    <div class="leg">
+      <div class="leg-i"><span class="ld" style="background:#378ADD"></span>OTA 59% · ฿109,919</div>
+      <div class="leg-i"><span class="ld" style="background:#1D9E75"></span>โอน 26% · ฿57,406</div>
+      <div class="leg-i"><span class="ld" style="background:#BA7517"></span>สด 13% · ฿30,420</div>
+    </div>
+    <div style="position:relative;height:155px"><canvas id="payChart"></canvas></div>
+  </div>
+  <div class="card">
+    <div class="card-ttl">Bookings by Day of Week</div>
+    <div class="wd-wrap">
+      <div class="wd-col"><div class="wd-lbl">จ</div><div class="wd-bw"><div class="wd-b" style="height:68%"></div></div><div class="wd-v">27</div></div>
+      <div class="wd-col"><div class="wd-lbl">อ</div><div class="wd-bw"><div class="wd-b" style="height:63%"></div></div><div class="wd-v">25</div></div>
+      <div class="wd-col"><div class="wd-lbl">พ</div><div class="wd-bw"><div class="wd-b" style="height:68%"></div></div><div class="wd-v">27</div></div>
+      <div class="wd-col"><div class="wd-lbl">พฤ</div><div class="wd-bw"><div class="wd-b" style="height:63%"></div></div><div class="wd-v">25</div></div>
+      <div class="wd-col"><div class="wd-lbl">ศ</div><div class="wd-bw"><div class="wd-b" style="height:93%"></div></div><div class="wd-v">37</div></div>
+      <div class="wd-col"><div class="wd-lbl">ส</div><div class="wd-bw"><div class="wd-b" style="height:100%"></div></div><div class="wd-v">40</div></div>
+      <div class="wd-col"><div class="wd-lbl">อา</div><div class="wd-bw"><div class="wd-b" style="height:88%"></div></div><div class="wd-v">35</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- Top Rooms + Weekly -->
+<div class="row4b">
+  <div class="card">
+    <div class="card-ttl">Top 10 Rooms — Bookings · Room Nights · Revenue · ADR</div>
+    <table class="tbl">
+      <tr><th>ห้อง</th><th>Room Type</th><th style="text-align:right">BK</th><th style="text-align:right">RN</th><th style="text-align:right">Revenue</th><th style="text-align:right">ADR</th></tr>
+      <tr><td>1</td><td><span class="rt-badge" style="background:#F1EFE8;color:#5F5E5A">Superior</span></td><td style="text-align:right">31</td><td style="text-align:right">31</td><td style="text-align:right">฿22,369</td><td style="text-align:right">฿722</td></tr>
+      <tr><td>103</td><td><span class="rt-badge" style="background:#EEEDFE;color:#534AB7">Deluxe Cottage</span></td><td style="text-align:right">22</td><td style="text-align:right">22</td><td style="text-align:right">฿20,590</td><td style="text-align:right">฿936</td></tr>
+      <tr><td>2</td><td><span class="rt-badge" style="background:#F1EFE8;color:#5F5E5A">Superior</span></td><td style="text-align:right">22</td><td style="text-align:right">22</td><td style="text-align:right">฿16,172</td><td style="text-align:right">฿735</td></tr>
+      <tr><td>3</td><td><span class="rt-badge" style="background:#F1EFE8;color:#5F5E5A">Superior</span></td><td style="text-align:right">20</td><td style="text-align:right">20</td><td style="text-align:right">฿14,889</td><td style="text-align:right">฿744</td></tr>
+      <tr><td>202</td><td><span class="rt-badge" style="background:#E1F5EE;color:#0F6E56">Pet Friendly</span></td><td style="text-align:right">10</td><td style="text-align:right">10</td><td style="text-align:right">฿14,096</td><td style="text-align:right">฿1,410</td></tr>
+      <tr><td>104</td><td><span class="rt-badge" style="background:#EEEDFE;color:#534AB7">Deluxe Cottage</span></td><td style="text-align:right">13</td><td style="text-align:right">13</td><td style="text-align:right">฿12,929</td><td style="text-align:right">฿995</td></tr>
+      <tr><td>203</td><td><span class="rt-badge" style="background:#E1F5EE;color:#0F6E56">Pet Friendly</span></td><td style="text-align:right">8</td><td style="text-align:right">8</td><td style="text-align:right">฿12,713</td><td style="text-align:right">฿1,589</td></tr>
+      <tr><td>405</td><td><span class="rt-badge" style="background:#FAEEDA;color:#854F0B">Water Front</span></td><td style="text-align:right">7</td><td style="text-align:right">7</td><td style="text-align:right">฿11,161</td><td style="text-align:right">฿1,594</td></tr>
+      <tr><td>302</td><td><span class="rt-badge" style="background:#E6F1FB;color:#185FA5">Pool Access</span></td><td style="text-align:right">8</td><td style="text-align:right">8</td><td style="text-align:right">฿11,020</td><td style="text-align:right">฿1,377</td></tr>
+      <tr><td>102</td><td><span class="rt-badge" style="background:#EEEDFE;color:#534AB7">Deluxe Cottage</span></td><td style="text-align:right">12</td><td style="text-align:right">12</td><td style="text-align:right">฿10,407</td><td style="text-align:right">฿867</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-ttl">Weekly Revenue &amp; Room Nights Sold</div>
+    <div class="leg">
+      <div class="leg-i"><span class="ld" style="background:#7F77DD"></span>Revenue (฿)</div>
+      <div class="leg-i"><span class="ld" style="background:#E24B4A;border-radius:50%"></span>Room Nights</div>
+    </div>
+    <div style="position:relative;height:200px"><canvas id="wkChart"></canvas></div>
+  </div>
+</div>
+
+<!-- ADR by Room Type -->
+<div class="card" style="margin-bottom:12px">
+  <div class="card-ttl">ADR by Room Type — เปรียบเทียบราคาเฉลี่ยต่อคืนแต่ละประเภท</div>
+  <div style="position:relative;height:110px"><canvas id="adrChart"></canvas></div>
+</div>
+
+<!-- Heatmap -->
+<div class="card">
+  <div class="card-ttl">Daily Occupancy Rate (%) — Heatmap 51 วัน</div>
+  <div class="hm-wrap" id="heatmap"></div>
+  <div style="display:flex;align-items:center;gap:8px;margin-top:10px;font-size:11px;color:var(--color-text-secondary)">
+    <span>0%</span>
+    <div style="display:flex;gap:2px">
+      <div style="width:14px;height:10px;background:#E1F5EE;border-radius:2px"></div>
+      <div style="width:14px;height:10px;background:#9FE1CB;border-radius:2px"></div>
+      <div style="width:14px;height:10px;background:#5DCAA5;border-radius:2px"></div>
+      <div style="width:14px;height:10px;background:#1D9E75;border-radius:2px"></div>
+      <div style="width:14px;height:10px;background:#085041;border-radius:2px"></div>
+    </div>
+    <span>60%+</span>
+    <span style="margin-left:auto">สูงสุด 17 มี.ค. 60.9% · 14 ห้อง · ฿13,570</span>
+  </div>
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const isDark=matchMedia('(prefers-color-scheme:dark)').matches;
+const gc=isDark?'rgba(255,255,255,.06)':'rgba(0,0,0,.06)';
+const tc=isDark?'#b0afa8':'#888780';
+
+const dd=[{"d":"01/02","occ":1,"occ_pct":4.3,"rev":790,"rn":1,"adr":790},{"d":"02/02","occ":0,"occ_pct":0.0,"rev":0,"rn":0,"adr":0},{"d":"03/02","occ":0,"occ_pct":0.0,"rev":0,"rn":0,"adr":0},{"d":"04/02","occ":2,"occ_pct":8.7,"rev":1580,"rn":2,"adr":790},{"d":"05/02","occ":0,"occ_pct":0.0,"rev":0,"rn":0,"adr":0},{"d":"06/02","occ":0,"occ_pct":0.0,"rev":0,"rn":0,"adr":0},{"d":"07/02","occ":2,"occ_pct":8.7,"rev":2380,"rn":2,"adr":1190},{"d":"08/02","occ":6,"occ_pct":26.1,"rev":5240,"rn":6,"adr":873},{"d":"09/02","occ":3,"occ_pct":13.0,"rev":2871,"rn":3,"adr":957},{"d":"10/02","occ":0,"occ_pct":0.0,"rev":0,"rn":0,"adr":0},{"d":"11/02","occ":5,"occ_pct":21.7,"rev":6860,"rn":5,"adr":1372},{"d":"12/02","occ":1,"occ_pct":4.3,"rev":1290,"rn":1,"adr":1290},{"d":"13/02","occ":5,"occ_pct":21.7,"rev":5181,"rn":5,"adr":1036},{"d":"14/02","occ":10,"occ_pct":43.5,"rev":11828,"rn":10,"adr":1183},{"d":"15/02","occ":2,"occ_pct":8.7,"rev":1879,"rn":2,"adr":940},{"d":"16/02","occ":3,"occ_pct":13.0,"rev":2071,"rn":3,"adr":690},{"d":"17/02","occ":3,"occ_pct":13.0,"rev":2371,"rn":3,"adr":790},{"d":"18/02","occ":2,"occ_pct":8.7,"rev":1689,"rn":2,"adr":845},{"d":"19/02","occ":2,"occ_pct":8.7,"rev":2013,"rn":2,"adr":1006},{"d":"20/02","occ":2,"occ_pct":8.7,"rev":1462,"rn":2,"adr":731},{"d":"21/02","occ":3,"occ_pct":13.0,"rev":3570,"rn":3,"adr":1190},{"d":"22/02","occ":4,"occ_pct":17.4,"rev":3961,"rn":4,"adr":990},{"d":"23/02","occ":4,"occ_pct":17.4,"rev":3461,"rn":4,"adr":865},{"d":"24/02","occ":0,"occ_pct":0.0,"rev":0,"rn":0,"adr":0},{"d":"25/02","occ":4,"occ_pct":17.4,"rev":2905,"rn":4,"adr":726},{"d":"26/02","occ":9,"occ_pct":39.1,"rev":8355,"rn":9,"adr":928},{"d":"27/02","occ":9,"occ_pct":39.1,"rev":7431,"rn":9,"adr":826},{"d":"28/02","occ":6,"occ_pct":26.1,"rev":6378,"rn":6,"adr":1063},{"d":"01/03","occ":10,"occ_pct":43.5,"rev":10306,"rn":10,"adr":1031},{"d":"02/03","occ":5,"occ_pct":21.7,"rev":4312,"rn":5,"adr":862},{"d":"03/03","occ":6,"occ_pct":26.1,"rev":4241,"rn":6,"adr":707},{"d":"04/03","occ":6,"occ_pct":26.1,"rev":5440,"rn":6,"adr":907},{"d":"05/03","occ":4,"occ_pct":17.4,"rev":2760,"rn":4,"adr":690},{"d":"06/03","occ":10,"occ_pct":43.5,"rev":9792,"rn":10,"adr":979},{"d":"07/03","occ":9,"occ_pct":39.1,"rev":7432,"rn":9,"adr":826},{"d":"08/03","occ":7,"occ_pct":30.4,"rev":4770,"rn":7,"adr":681},{"d":"09/03","occ":5,"occ_pct":21.7,"rev":3451,"rn":5,"adr":690},{"d":"10/03","occ":2,"occ_pct":8.7,"rev":1380,"rn":2,"adr":690},{"d":"11/03","occ":5,"occ_pct":21.7,"rev":4550,"rn":5,"adr":910},{"d":"12/03","occ":4,"occ_pct":17.4,"rev":3360,"rn":4,"adr":840},{"d":"13/03","occ":4,"occ_pct":17.4,"rev":4560,"rn":4,"adr":1140},{"d":"14/03","occ":7,"occ_pct":30.4,"rev":8411,"rn":7,"adr":1202},{"d":"15/03","occ":2,"occ_pct":8.7,"rev":1381,"rn":2,"adr":690},{"d":"16/03","occ":5,"occ_pct":21.7,"rev":4572,"rn":5,"adr":914},{"d":"17/03","occ":14,"occ_pct":60.9,"rev":13570,"rn":14,"adr":969},{"d":"18/03","occ":3,"occ_pct":13.0,"rev":2370,"rn":3,"adr":790},{"d":"19/03","occ":5,"occ_pct":21.7,"rev":5010,"rn":5,"adr":1002},{"d":"20/03","occ":7,"occ_pct":30.4,"rev":7166,"rn":7,"adr":1024},{"d":"21/03","occ":3,"occ_pct":13.0,"rev":3053,"rn":3,"adr":1018},{"d":"22/03","occ":3,"occ_pct":13.0,"rev":3178,"rn":3,"adr":1059},{"d":"23/03","occ":2,"occ_pct":8.7,"rev":1880,"rn":2,"adr":940}];
+const ctx = document.getElementById('dualChart').getContext('2d');
+
+const gradient = ctx.createLinearGradient(0,0,0,200);
+gradient.addColorStop(0,'rgba(31,61,43,0.8)');
+gradient.addColorStop(1,'rgba(31,61,43,0.05)');
+
+new Chart(document.getElementById('dualChart'),{type:'bar',data:{labels:dd.map(r=>r.d),datasets:[{type:'bar',label:'Revenue',data:dd.map(r=>r.rev),backgroundColor: gradient,borderRadius:2,yAxisID:'y'},{type:'line',label:'Occ%',data:dd.map(r=>r.occ_pct),borderColor:'#1D9E75',backgroundColor:'transparent',borderWidth:1.8,pointRadius:2,tension:0.3,yAxisID:'y2'},{type:'line',label:'ADR',data:dd.map(r=>r.adr||null),borderColor:'#EF9F27',backgroundColor:'transparent',borderWidth:1.5,pointRadius:0,tension:0.3,yAxisID:'y',borderDash:[4,3]}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:tc,font:{size:9},maxRotation:45,autoSkip:true,maxTicksLimit:18},grid:{color:gc}},y:{position:'left',ticks:{color:tc,font:{size:9},callback:v=>'฿'+Math.round(v/1000)+'k'},grid:{color:gc}},y2:{position:'right',min:0,max:70,ticks:{color:'#1D9E75',font:{size:9},callback:v=>v+'%'},grid:{display:false}}}}});
+
+new Chart(document.getElementById('rtChart'),{type:'bar',data:{labels:['Superior','Deluxe\nCottage','Pet\nFriendly','Pool\nAccess','Water\nFront'],datasets:[{data:[76130,59180,31204,15780,20219],backgroundColor:['#1F3D2B',
+  '#2c5a40',
+  '#3f7a5a',
+  '#5c9c78',
+  '#8fbfa3'],borderRadius:4}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:tc,font:{size:10}},grid:{display:false}},y:{ticks:{color:tc,font:{size:9},callback:v=>'฿'+Math.round(v/1000)+'k'},grid:{color:gc}}}}});
+
+new Chart(document.getElementById('payChart'),{type:'doughnut',data:{labels:['OTA','เงินโอน','เงินสด'],datasets:[{data:[128,56,28],backgroundColor:['#1F3D2B',
+  '#5c9c78',
+  '#cfded6'],borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'65%',plugins:{legend:{display:false}}}});
+
+new Chart(document.getElementById('wkChart'),{type:'bar',data:{labels:['W5','W6','W7','W8','W9','W10','W11','W12','W13'],datasets:[{type:'bar',label:'Revenue',data:[790,9200,29909,17137,38837,38747,27093,38919,1880],backgroundColor:'rgba(31,61,43,0.6)',borderColor:'#1F3D2B',borderRadius:3,yAxisID:'y'},{type:'line',label:'RN',data:[1,10,26,19,42,47,29,40,2],borderColor:'#E24B4A',backgroundColor:'transparent',borderWidth:2,pointRadius:4,pointBackgroundColor:'#E24B4A',tension:0.2,yAxisID:'y2'}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:tc,font:{size:10}},grid:{display:false}},y:{position:'left',ticks:{color:tc,font:{size:9},callback:v=>'฿'+Math.round(v/1000)+'k'},grid:{color:gc}},y2:{position:'right',min:0,max:55,ticks:{color:'#E24B4A',font:{size:9},callback:v=>v+' RN'},grid:{display:false}}}}});
+
+new Chart(document.getElementById('adrChart'),{type:'bar',data:{labels:['Superior','Deluxe Cottage with Garden View','Pet Friendly','Pool Access','Water Front with Balcony'],datasets:[{label:'ADR (฿)',data:[725,955,1486,1127,1444],backgroundColor:['#1F3D2B',
+  '#2c5a40',
+  '#3f7a5a',
+  '#5c9c78',
+  '#8fbfa3'],borderRadius:4}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>' ฿'+ctx.raw.toLocaleString()}}},scales:{x:{ticks:{color:tc,font:{size:10},callback:v=>'฿'+v},grid:{display:false},min:0,max:1700},y:{ticks:{color:tc,font:{size:11}},grid:{display:false}}}}});
+
+const hm=document.getElementById('heatmap');
+const colors=['#E1F5EE','#9FE1CB','#5DCAA5','#1D9E75','#0F6E56','#085041'];
+dd.forEach(r=>{const p=r.occ_pct;const ci=p===0?0:p<10?1:p<20?2:p<35?3:p<50?4:5;const el=document.createElement('div');el.className='hm-cell';el.style.background=colors[ci];el.title=r.d+' | Occ: '+r.occ_pct+'% ('+r.occ+' ห้อง) | Rev: ฿'+r.rev.toLocaleString();hm.appendChild(el);});
+</script>
